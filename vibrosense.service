@@ -1,0 +1,18 @@
+[Unit]
+Description=VibroSense telemetry
+After=local-fs.target
+
+[Service]
+User=vibrosense
+SupplementaryGroups=i2c spi
+EnvironmentFile=/etc/vibrosense.env
+WorkingDirectory=/var/lib/vibrosense
+StateDirectory=vibrosense
+ExecStart=/opt/vibrosense/pi/.venv/bin/python /opt/vibrosense/pi/acquire.py
+Restart=on-failure
+RestartSec=10
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

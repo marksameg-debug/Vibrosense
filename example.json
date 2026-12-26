@@ -1,0 +1,54 @@
+{
+  "device": "2c3035ca-ffaa-4c6a-8812-2395c4480813",
+  "motor": "M1",
+  "events": [
+    {
+      "at": "2026-12-25T19:03:39.753287+00:00",
+      "temperature": 27.7489,
+      "temperatureUnit": "degC",
+      "vibration": {
+        "X_RMS": 1.2604,
+        "X_Peak": 2.6654,
+        "Y_RMS": 0.9223,
+        "Y_Peak": 1.8891,
+        "Z_RMS": 0.1648,
+        "Z_Peak": 0.3104
+      },
+      "unit": "SIMULATED_native_unknown",
+      "rate": null,
+      "window": null,
+      "calibration": null,
+      "schema": "measured_motor_dataset.csv",
+      "clock": "unknown",
+      "flags": [
+        "unverified native units",
+        "CSV row 2"
+      ],
+      "origin": "replay",
+      "model": "SIMULATED",
+      "version": "1.0-SIMULATED",
+      "prediction": "healthy",
+      "probabilities": {
+        "healthy": 0.9997824147958689,
+        "imbalance": 0.00014678874395387793,
+        "looseness": 0.0,
+        "misalignment": 7.079646017699115e-05,
+        "overheating": 0.0
+      },
+      "ms": 1.3352999994822312,
+      "provenance": "simulated",
+      "status": "ready",
+      "device": "2c3035ca-ffaa-4c6a-8812-2395c4480813",
+      "v": 1,
+      "id": "b6234068-c759-4ad0-a07a-6f7dfb9bb308",
+      "session": "4d0b0af8-b0fd-407d-b0b8-c98f4cbdcf29",
+      "seq": 1,
+      "motor": "M1"
+    }
+  ],
+  "queue": {
+    "pending": 1,
+    "capacity": 604800,
+    "quarantine": 0
+  }
+}
