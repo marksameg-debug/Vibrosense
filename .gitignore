@@ -1,0 +1,16 @@
+node_modules
+.next
+.env*
+!.env.example
+*.sqlite*
+__pycache__
+.local*
+*.tsbuildinfo
+pi/*.joblib
+pi/*.zip
+pi/*.ipynb
+
+pi/device.env
+pi/.venv/
+qa-*.png
+VibroSense.html
